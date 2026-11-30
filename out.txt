@@ -1,0 +1,23 @@
+local scripts in index.html: 32
+
+===== RESULTS =====
+FAIL initial render: programs screen :: no programs header
+FAIL create program flow :: element not found for click
+FAIL start workout :: Cannot read properties of undefined (reading 'getPrograms')
+FAIL adjust set weight/reps via +/- buttons :: element not found for click
+FAIL add set requires filled previous :: element not found for click
+FAIL drop set creation :: element not found for click
+FAIL remove set via confirm :: element not found for click
+FAIL exercise menu + note modal :: element not found for click
+FAIL finish workout saves history :: element not found for click
+FAIL history tab renders :: history card missing
+FAIL stats tab renders :: stats title missing
+FAIL superset creation & dissolve :: element not found for click
+FAIL back button from workout prompts exit :: element not found for click
+FAIL discard workout :: element not found for click
+FAIL muscle groups modal CRUD :: element not found for click
+FAIL reset all data :: window.resetAllData is not a function
+FAIL active workout persistence :: element not found for click
+FAIL weight/reps validation :: window.parseWeight is not a function
+
+0/18 checks passed; page errors: 0
